@@ -1,11 +1,15 @@
-MYPERF TOOLKIT v1.1 - METTRE A JOUR LE SITE
+MYPERF TOOLKIT v1.2 - METTRE A JOUR LE SITE
 ===========================================
 
 Fichiers à envoyer sur GitHub (ils remplacent les anciens) :
    - index.html            (l'application)
-   - sw.js                 (numéro de version du cache : myperf-v1.1)
+   - sw.js                 (numéro de version du cache : myperf-v1.2)
    - manifest.webmanifest  (nouveau nom)
-   - icon-180.png, icon-192.png, icon-512.png  (nouvelle icône)
+   - icon-180.png, icon-192.png, icon-512.png  (icône)
+
+NOUVEAUTÉS v1.2 : tuiles d'immatriculation sur l'accueil, pavé numérique tactile,
+bouton Main menu (Réglage), ⟳ = reset de la page active, logo ALFL.
+Si tu as déjà installé la v1.1, seuls index.html et sw.js changent.
 
 1) SUR GITHUB
    - Ouvre le dépôt, puis "Add file" > "Upload files".
@@ -14,7 +18,7 @@ Fichiers à envoyer sur GitHub (ils remplacent les anciens) :
 
 2) SUR L'IPAD
    - Ouvre l'application DEUX fois, avec du réseau.
-   - L'écran de démarrage doit afficher "v1.1 · AirportDB ...".
+   - L'écran de démarrage doit afficher "v1.2 · AirportDB ...".
    - Pour voir le NOUVEAU NOM et la NOUVELLE ICÔNE sur l'écran d'accueil :
      supprime l'ancienne icône, ouvre le site dans Safari,
      Partager > "Sur l'écran d'accueil". (iOS garde le nom et l'icône d'origine.)
@@ -23,7 +27,7 @@ Fichiers à envoyer sur GitHub (ils remplacent les anciens) :
 
 3) POUR LES PROCHAINES VERSIONS
    - Remplace index.html, et change le numéro dans sw.js
-     (ligne  const CACHE = 'myperf-v1.1';  puis v1.2, v1.3, etc.).
+     (ligne  const CACHE = 'myperf-v1.2';  puis v1.2, v1.3, etc.).
    - Sans ce changement, les tablettes gardent l'ancienne version.
 
 A SAVOIR
