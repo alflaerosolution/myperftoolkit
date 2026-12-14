@@ -1,0 +1,32 @@
+MYPERF TOOLKIT v1.1 - METTRE A JOUR LE SITE
+===========================================
+
+Fichiers à envoyer sur GitHub (ils remplacent les anciens) :
+   - index.html            (l'application)
+   - sw.js                 (numéro de version du cache : myperf-v1.1)
+   - manifest.webmanifest  (nouveau nom)
+   - icon-180.png, icon-192.png, icon-512.png  (nouvelle icône)
+
+1) SUR GITHUB
+   - Ouvre le dépôt, puis "Add file" > "Upload files".
+   - Glisse les 6 fichiers, puis "Commit changes".
+   - Attends une à deux minutes.
+
+2) SUR L'IPAD
+   - Ouvre l'application DEUX fois, avec du réseau.
+   - L'écran de démarrage doit afficher "v1.1 · AirportDB ...".
+   - Pour voir le NOUVEAU NOM et la NOUVELLE ICÔNE sur l'écran d'accueil :
+     supprime l'ancienne icône, ouvre le site dans Safari,
+     Partager > "Sur l'écran d'accueil". (iOS garde le nom et l'icône d'origine.)
+   - Les données (avions, saisies, checklists) sont stockées par site : si l'adresse
+     ne change pas, elles sont conservées, même en réinstallant l'icône.
+
+3) POUR LES PROCHAINES VERSIONS
+   - Remplace index.html, et change le numéro dans sw.js
+     (ligne  const CACHE = 'myperf-v1.1';  puis v1.2, v1.3, etc.).
+   - Sans ce changement, les tablettes gardent l'ancienne version.
+
+A SAVOIR
+ - Le bouton "Mettre à jour la base (OurAirports)" de la page Réglage ne marche que sur
+   l'application hébergée (GitHub), avec du réseau.
+ - L'application reste une aide : à vérifier avec le manuel de vol avant tout vol.
